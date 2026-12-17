@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" fill="none">
+  <rect width="1100" height="220" rx="14" fill="#0B1220"/>
+  <text x="36" y="38" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Real-Time AML Transaction Evaluation Pipeline</text>
+  <g font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <rect x="30" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#38BDF8"/><text x="85" y="104" fill="#F8FAFC">1. Receive</text><text x="85" y="122" fill="#94A3B8" font-size="10">Idempotency</text>
+    <line x1="140" y1="108" x2="162" y2="108" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="162" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#38BDF8"/><text x="217" y="104" fill="#F8FAFC">2. Features</text><text x="217" y="122" fill="#94A3B8" font-size="10">1h/24h Windows</text>
+    <line x1="272" y1="108" x2="294" y2="108" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="294" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#3B82F6"/><text x="349" y="104" fill="#F8FAFC">3. Rules</text><text x="349" y="122" fill="#94A3B8" font-size="10">8 Active Rules</text>
+    <line x1="404" y1="108" x2="426" y2="108" stroke="#3B82F6" stroke-width="2"/>
+    <rect x="426" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#8B5CF6"/><text x="481" y="104" fill="#F8FAFC">4. AI + SHAP</text><text x="481" y="122" fill="#94A3B8" font-size="10">0–100 Score</text>
+    <line x1="536" y1="108" x2="558" y2="108" stroke="#8B5CF6" stroke-width="2"/>
+    <rect x="558" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#F59E0B"/><text x="613" y="104" fill="#F8FAFC">5. Alert</text><text x="613" y="122" fill="#94A3B8" font-size="10">Ranked Queue</text>
+    <line x1="668" y1="108" x2="690" y2="108" stroke="#F59E0B" stroke-width="2"/>
+    <rect x="690" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#10B981"/><text x="745" y="104" fill="#F8FAFC">6. Graph</text><text x="745" y="122" fill="#94A3B8" font-size="10">Entity Links</text>
+    <line x1="800" y1="108" x2="822" y2="108" stroke="#10B981" stroke-width="2"/>
+    <rect x="822" y="74" width="110" height="68" rx="8" fill="#1E293B" stroke="#F43F5E"/><text x="877" y="104" fill="#F8FAFC">7. Case</text><text x="877" y="122" fill="#94A3B8" font-size="10">SLA &amp; Evidence</text>
+    <line x1="932" y1="108" x2="954" y2="108" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="954" y="74" width="116" height="68" rx="8" fill="#1E293B" stroke="#38BDF8"/><text x="1012" y="104" fill="#F8FAFC">8. Live UI</text><text x="1012" y="122" fill="#94A3B8" font-size="10">SSE + Audit</text>
+  </g>
+</svg>
